@@ -1,11 +1,10 @@
 # keylogger.lol
 
-> A GitHub-only redirect service for people who still read what they pipe to `bash`.
+> A curl|bash service for edgelords with a refined palate and sophisticated sense of meme, allowing them to discern subtle flavors of meme. Dilicious. 
 
 **keylogger.lol** is a tiny, edge-hosted redirect service that turns your installer URLs into slightly-alarming ones. Now you can finally get all that attention you felt was missing (from the IT admin, not Dad; Dad says 'ew').
 
-
-❌ Not a URL shortener.  
+❌ Not a URL shortener.   
 ❌ Not analytics.  
 ❌ Not a tracker.  
 ✅ Just redirects.
